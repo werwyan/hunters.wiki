@@ -1,5 +1,6 @@
 ## Welcome to our wiki page!
 All information regarding this plugin (Ominous Bounty) can be found here.
+Do not post bugs in the 'reviews' section, report them here instead: [Issue Tracker](https://github.com/werwyan/hunters/issues)
 
 ## Features
 A player-head is dropped when a player dies. 
