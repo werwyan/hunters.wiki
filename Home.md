@@ -8,6 +8,8 @@ How long this head will remain on the ground can be modified in config.yml.
 
 Once this head is right-clicked by a different player, this player will receive 50% (configurable) of the money from the player that died.
 
+A well-documented config.yml.
+
 ## Commands
 /bounty top | shows bounty hunters that collected the most amount of skulls.
 
